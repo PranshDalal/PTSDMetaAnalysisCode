@@ -1,0 +1,219 @@
+,role,degree,strength_trials,betweenness,eigenvector
+Waitlist,inactive comparator,32,59,0.23384252147693,0.5633563646459439
+Placebo,inactive comparator,34,57,0.22195198270467095,0.05508317577582535
+Treatment as usual (TAU),inactive comparator,34,51,0.19602676793537008,0.23351538719859863
+Trauma-focused cognitive behavioral therapy (TF-CBT),treatment,20,35,0.10172028787620185,0.422019542474597
+Prolonged Exposure (PE),treatment,19,30,0.06748520794219724,0.2403766182687271
+Cognitive Processing Therapy (CPT),treatment,15,21,0.13108750071115666,0.13479767788781594
+Internet-based facilitated self-help,treatment,6,17,0.07839079478864426,0.35010241102353595
+Present-Centered Therapy (PCT),active comparator,11,16,0.009579279740570063,0.16253699283172557
+Sertraline,treatment,6,15,0.0721468396199579,0.03936245217007021
+Eye Movement Desensitization and Reprocessing (EMDR),treatment,12,15,0.13509131251066728,0.1551552130676921
+Supportive counseling,active comparator,9,12,0.026156340672469705,0.13254349107088925
+Minimal attention,inactive comparator,6,10,0.011691414917221369,0.10436363598016893
+Sham,inactive comparator,5,10,0.0267110428400751,0.0033926923005141245
+Psychoeducation,active comparator,9,9,0.013547533708824033,0.06096908168625751
+Narrative Exposure Therapy (NET),treatment,7,9,0.006805768902543096,0.1275954711880847
+Fluoxetine,treatment,4,8,0.013398190817545657,0.023839033765910147
+Internet-based self-help,treatment,3,8,0.0,0.19682859817245746
+Prazosin,treatment,2,6,0.0,0.015364224164153697
+Prolonged Exposure (PE) + Placebo,active comparator,5,6,0.05849974398361495,0.0002441577468309281
+Cognitive Therapy for PTSD (CT-PTSD),treatment,4,6,0.0,0.13237026653018605
+Exposure therapy,active comparator,5,6,0.02191073562041304,0.08113209223883529
+Skills Training in Affective and Interpersonal Regulation (STAIR),treatment,5,6,0.0020161290322580645,0.08734209135519513
+Transcranial magnetic stimulation (TMS),treatment,1,6,0.0,0.0011198219103300384
+Cognitive behavioral therapy (CBT) without a trauma focus,treatment,4,5,0.0,0.04347447133020716
+Collaborative care,treatment,1,5,0.0,0.06423012164129209
+Coping skills treatment,treatment,5,5,0.013398190817545657,0.06893249856063793
+Imagery rescripting,treatment,5,5,0.006741764806280936,0.04627455022781766
+Exposure therapy + Skills Training in Affective and Interpersonal Regulation (STAIR),treatment,5,5,0.013462194913807818,0.018667304127261967
+Relaxation,active comparator,3,5,0.0,0.06634521087770154
+Seeking Safety,treatment,5,5,0.01115804744837003,0.014535229752598761
+Placebo augmentation + Treatment as usual (TAU),active comparator,5,5,0.0004266939750810719,
+Prolonged Exposure (PE) + Treatment as usual (TAU),treatment,4,5,0.011108266484610588,0.016010520754941415
+Attention control,inactive comparator,4,5,0.013611537805086192,0.005343656365887989
+Brexpiprazole + Sertraline,treatment,3,5,0.013440860215053764,0.0031247700990005792
+Interpersonal Psychotherapy (IPT),treatment,5,5,0.0,0.06287568962481016
+Virtual reality exposure therapy (VRET),treatment,4,4,0.0,0.057619125695401695
+Concurrent Treatment for PTSD and Substance Use Disorder Using Prolonged Exposure (COPE),treatment,3,4,0.0,0.014727749657742716
+Prolonged Exposure (PE) + Financial incentive + Treatment as usual (TAU),treatment,2,4,0.00883256528417818,0.02745357316754313
+Written Exposure Therapy (WET),treatment,3,4,0.006741764806280936,0.024780857795339156
+Relapse Prevention,active comparator,3,4,0.0,0.009835412787649666
+Integrated cognitive behavioral therapy for PTSD and SUD,treatment,3,4,0.006741764806280936,0.028168889589651483
+Meditation,treatment,4,4,0.0,0.03683891194731908
+Exercise,treatment,3,4,0.0,0.08056934281253028
+MDMA-assisted psychotherapy comparator,inactive comparator,1,3,0.0,
+Mindfulness-Based Stress Reduction (MBSR),treatment,2,3,0.0,0.03463344729070002
+Mirtazapine,treatment,2,3,0.0,0.006413213025042856
+Venlafaxine,treatment,2,3,0.0,0.008225799050882126
+Virtual reality exposure therapy (VRET) + D-cycloserine,treatment,2,3,4.266939750810719e-05,
+Mantram Repetition,treatment,2,3,0.0,0.03463344729070002
+Mindfulness,treatment,3,3,0.00019201228878648233,0.03036199136517773
+MDMA-assisted psychotherapy,treatment,1,3,0.0,
+Prolonged Exposure (PE) + Naltrexone,treatment,3,3,0.03302611367127496,1.351339116602782e-05
+Prolonged Exposure (PE) + Sertraline,treatment,2,3,0.06357740228707971,0.004344204058322844
+Paroxetine,treatment,2,3,0.0,0.006413213025042857
+Paroxetine + Naltrexone,treatment,3,3,2.1334698754053594e-05,
+Phenelzine,treatment,2,3,0.0,0.00624601092542949
+Stress Inoculation Training (SIT),treatment,3,3,0.0,0.03278075987421947
+Sertraline + Placebo,active comparator,1,3,0.0,0.0005156945740518178
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Sertraline and/or mianserin,treatment,3,3,0.0,0.057362574988661985
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Transcutaneous electrical acupoint stimulation,treatment,3,3,2.1334698754053594e-05,
+Sertraline and/or mianserin,treatment,3,3,0.0,0.057362574988662
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Sertraline + Transcutaneous electrical acupoint stimulation,treatment,3,3,2.1334698754053594e-05,
+Cognitive Behavioral Therapy for Insomnia (CBT-I) + Imagery Rehearsal Training (IRT),treatment,3,3,0.006869772998805257,0.007746229338244753
+Cognitive behavioral therapy (CBT) + Supportive counseling + Palmitoylethanolamide (PEA),treatment,3,3,0.013440860215053764,4.126973648288265e-08
+Exposure (experimental paradigm) + Placebo,active comparator,3,3,0.00012800819252432156,
+Desipramine + Naltrexone,treatment,3,3,2.1334698754053594e-05,
+Attention control + Treatment as usual (TAU),active comparator,3,3,5.6892530010809584e-05,0.001645854513774004
+Cognitive Behavioral Conjoint Therapy (CBCT),treatment,3,3,0.0,0.047568530244697524
+Behavioral activation (BA),treatment,1,3,0.0,0.038538072984775254
+Acupuncture,treatment,3,3,0.032855436081242535,0.05439361249620076
+Imagery Rehearsal Training (IRT) + Mianserin augmentation,treatment,3,3,0.013440860215053764,0.012924248644266476
+Behavioral activation (BA) + Cognitive Processing Therapy (CPT),treatment,1,2,0.0,0.014830836377107188
+Prolonged Exposure (PE) + Paroxetine,treatment,1,2,0.0,2.68629523163286e-05
+Prolonged Exposure (PE) + Skills Training in Affective and Interpersonal Regulation (STAIR),treatment,1,2,0.0,0.026446941448003067
+Citalopram,treatment,2,2,0.0,0.005195592670982234
+Divalproex,treatment,1,2,0.0,0.0060604127597997815
+Exercise + Treatment as usual (TAU),treatment,2,2,0.002204585537918862,0.012936565201724422
+Guanfacine,treatment,1,2,0.0,0.0060604127597997815
+Imagery rescripting + Prolonged Exposure (PE),treatment,1,2,0.0,0.026446941448003067
+Imipramine,treatment,2,2,0.0,0.0033738086121347945
+Hydroxyzine,treatment,2,2,0.0,0.0038754149109748743
+Eye Movement Desensitization and Reprocessing (EMDR) + Skills Training in Affective and Interpersonal Regulation (STAIR),treatment,2,2,0.0,0.009562231900317759
+Emotional Freedom Technique (EFT),treatment,2,2,0.0,0.039526376904639726
+Control,inactive comparator,2,2,0.006741764806280936,0.0038035886160712657
+Dialectical Behavior Therapy (DBT) + Trauma-focused cognitive behavioral therapy (TF-CBT),treatment,2,2,0.0,0.02026144251681201
+Desipramine + Placebo,active comparator,2,2,0.0,
+Cognitive Processing Therapy (CPT) + Placebo,active comparator,2,2,4.266939750810719e-05,
+Biofeedback,treatment,1,2,0.0,0.06198212162838093
+Attention bias modification (ABM),treatment,1,2,0.0,0.0005879247659142013
+Adaptive Disclosure (AD),treatment,2,2,0.0,0.016356816822736788
+Sertraline + Sham,active comparator,2,2,0.0,
+Sham + Treatment as usual (TAU),inactive comparator,2,2,4.266939750810719e-05,
+Placebo augmentation + Sertraline,treatment,2,2,4.266939750810719e-05,
+Symptom monitoring,inactive comparator,2,2,0.0004266939750810719,0.0078415496384984
+Supportive counseling + Placebo,active comparator,2,2,0.019969278033794165,7.456617990062832e-07
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Positive memory evocation,treatment,2,2,0.006741764806280936,0.031085132558682223
+Topiramate,treatment,1,2,0.0,0.0060604127597997815
+Tianeptine,treatment,2,2,0.0,0.0013877631390950655
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Sham,active comparator,2,2,0.0,
+Virtual reality exposure therapy (VRET) + Placebo,active comparator,1,2,0.0,
+Moclobemide,treatment,2,2,0.0,0.0013877631390950766
+Paroxetine + Placebo,active comparator,2,2,0.0,
+Ketamine,treatment,1,2,0.0,
+Motivational Enhancement Therapy (MET) + Prolonged Exposure (PE) + Treatment as usual (TAU),treatment,2,2,0.0,0.0009713031289791591
+Multi-modal Motion-assisted Memory Desensitization and Reconsolidation (3MDR),treatment,2,2,0.006741764806280936,0.012885017763352111
+Midazolam,active comparator,1,2,0.0,
+Cognitive behavioral therapy (CBT) + Supportive counseling + Placebo,active comparator,1,1,0.0,2.270308799328417e-09
+Cognitive Processing Therapy (CPT) + Symptom monitoring,active comparator,1,1,0.0,
+Imagery Rehearsal Training (IRT) + Treatment as usual (TAU),active comparator,1,1,0.0,0.0007109818950282233
+Imagery rehearsal training (IRT) + Trauma-focused cognitive behavioral therapy (TF-CBT),treatment,1,1,0.0,0.023215914696955307
+Ganaxolone,treatment,1,1,0.0,0.0030302063798998908
+Fatty acid amide hydrolase inhibitor + Internet-based facilitated self-help,treatment,1,1,0.0,
+High-definition transcranial alternating current stimulation,treatment,1,1,0.0,0.00018663698505500857
+Imagery Rehearsal Training (IRT),treatment,1,1,0.0,0.0033539987065055272
+Eye Movement Desensitization and Reprocessing (EMDR) + Treatment as usual (TAU),treatment,1,1,0.0,0.01284602432825842
+Eszopiclone,treatment,1,1,0.0,0.0030302063798998908
+Dialogical Exposure Therapy,treatment,1,1,0.0,0.007415418188553594
+Doxazosin,treatment,1,1,0.0,0.0030302063798998908
+Exposure therapy + Placebo,active comparator,1,1,0.0,
+Exposure therapy + Imagery rescripting,treatment,1,1,0.0,0.004463195523026491
+Exposure therapy + D-cycloserine,treatment,1,1,0.0,
+Eye Movement Desensitization and Reprocessing (EMDR) + Trauma-focused cognitive behavioral therapy (TF-CBT),treatment,1,1,0.0,0.030991060814190466
+Cognitive Behavioral Therapy for Insomnia (CBT-I) + Prolonged Exposure (PE),treatment,1,1,0.0,
+Cognitive Bias Modification (CBM) + Treatment as usual (TAU),treatment,1,1,0.0,
+Cognitive Processing Therapy (CPT) + Sleep-directed hypnosis,treatment,1,1,0.0,
+Aripiprazole augmentation + Treatment as usual (TAU),treatment,1,1,0.0,
+Accelerated Resolution Therapy (ART),treatment,1,1,0.0,0.00029396238295710064
+Addiction Counseling,active comparator,1,1,0.0,0.0015496119776506976
+Brexpiprazole + Placebo,active comparator,1,1,0.0,0.00017189819135060406
+Brief Eclectic Psychotherapy (BEP),treatment,1,1,0.0,0.008535316090449257
+Brofaromine,treatment,1,1,0.0,0.0030302063798998908
+Bright light exposure,treatment,1,1,0.0,0.00018663698505500857
+Bupropion,treatment,1,1,0.0,0.0030302063798998908
+C-METTA,treatment,1,1,0.0,0.030991060814190466
+Cannabis comparator,inactive comparator,1,1,0.0,
+Cannabis,treatment,1,1,0.0,
+Cognitive Behavioral Social Rhythm Group Therapy,treatment,1,1,0.0,0.008941398634183187
+Cognitive Behavioral Therapy for Insomnia (CBT-I),active comparator,1,1,0.0,0.0004261314499448046
+Animal-assisted,treatment,1,1,0.0,0.030991060814190466
+BNC210,treatment,1,1,0.0,0.0030302063798998908
+Cognitive Processing Therapy (CPT) + Transcranial magnetic stimulation (TMS),treatment,1,1,0.0,
+Cognitive Processing Therapy (CPT) + Zonisamide,treatment,1,1,0.0,
+Cognitive Processing Therapy (CPT) + Smoking cessation treatment,treatment,1,1,0.0,
+Cognitive Processing Therapy (CPT) + Prebiotic,treatment,1,1,0.0,
+Cognitive Processing Therapy (CPT) + Sham,active comparator,1,1,0.0,
+Compassion-focused therapy + Treatment as usual (TAU),treatment,1,1,0.0,0.01284602432825842
+Coping skills treatment + Trauma-focused cognitive behavioral therapy (TF-CBT),treatment,1,1,0.0,
+Cognitive rehabilitation,treatment,1,1,0.0,0.0033539987065055272
+Compassion-focused therapy,treatment,1,1,0.0,0.013223470724001533
+D-serine,treatment,1,1,0.0,0.0030302063798998908
+Creating Change,treatment,1,1,0.0,0.0007996043312550973
+Dexamethasone + Exposure (experimental paradigm),treatment,1,1,0.0,
+Dialectical Behavior Therapy (DBT),active comparator,1,1,0.0,0.0070192142227600805
+Dialectical Behavior Therapy (DBT) + Eye Movement Desensitization and Reprocessing (EMDR),treatment,1,1,0.0,0.008535316090449257
+Imagery rescripting + Treatment as usual (TAU),treatment,1,1,0.0,0.01284602432825842
+Imagery rescripting + Schema therapy,treatment,1,1,0.0,0.0025456309545040896
+Prolonged Exposure (PE) + Yohimbine,treatment,1,1,0.0,1.34314761581643e-05
+Prolonged Exposure (PE) + Midazolam,active comparator,1,1,0.0,
+Pregabalin augmentation + Treatment as usual (TAU),treatment,1,1,0.0,
+Prolonged Exposure (PE) + Psychoeducation,active comparator,1,1,0.0,
+Prolonged Exposure (PE) + Ketamine,treatment,1,1,0.0,
+Placebo augmentation,active comparator,1,1,0.0,
+PTSD Family Education,active comparator,1,1,0.0,
+Oxytocin + Exposure (experimental paradigm),treatment,1,1,0.0,
+Olanzapine augmentation + Treatment as usual (TAU),treatment,1,1,0.0,
+Olanzapine,treatment,1,1,0.0,0.0030302063798998908
+Observed and Experiential Integration - Switching component,treatment,1,1,0.0,0.030991060814190466
+Prolonged Exposure (PE) + D-cycloserine,treatment,1,1,0.0,1.34314761581643e-05
+Nefazodone,treatment,1,1,0.0,0.0030302063798998908
+N-acetylcysteine,treatment,1,1,0.0,0.0030302063798998908
+Mindfulness + Treatment as usual (TAU),treatment,1,1,0.0,0.01284602432825842
+Metacognitive Therapy,treatment,1,1,0.0,0.030991060814190466
+Losartan,treatment,1,1,0.0,0.0030302063798998908
+Memantine,treatment,1,1,0.0,0.0030302063798998908
+Internet-based facilitated self-help + Placebo,active comparator,1,1,0.0,
+Internal Family Systems (IFS),treatment,1,1,0.0,0.007291412061856464
+Interpersonal Psychotherapy (IPT) + Narrative Exposure Therapy (NET),treatment,1,1,0.0,0.030991060814190466
+Lanicemine,treatment,1,1,0.0,0.0030302063798998908
+Multi-modal Memory Restructuring (3MR),treatment,1,1,0.0,0.01284602432825842
+Mifepristone,treatment,1,1,0.0,0.0030302063798998908
+Mianserin augmentation + Treatment as usual (TAU),active comparator,1,1,0.0,0.0007109818950282233
+Mirtazapine augmentation + Sertraline,treatment,1,1,0.0,
+Music therapy,treatment,1,1,0.0,0.030991060814190466
+Neurofeedback,treatment,1,1,0.0,0.01284602432825842
+Music therapy + Treatment as usual (TAU),treatment,1,1,0.0,0.01284602432825842
+Risperidone,treatment,1,1,0.0,0.0030302063798998908
+Supportive counseling + Trauma-focused cognitive behavioral therapy (TF-CBT),active comparator,1,1,0.0,
+Supportive counseling + Palmitoylethanolamide (PEA),active comparator,1,1,0.0,2.270308799328417e-09
+Supportive counseling + Exposure therapy,active comparator,1,1,0.0,0.0010269158098685008
+Supportive counseling + Naltrexone,active comparator,1,1,0.0,7.433914902098591e-07
+Structured Approach Therapy,treatment,1,1,0.0,
+Skills Training in Affective and Interpersonal Regulation (STAIR) + Supportive counseling,active comparator,1,1,0.0,0.0010269158098685008
+Smoking cessation treatment,active comparator,1,1,0.0,
+Somatic Experiencing,treatment,1,1,0.0,0.030991060814190466
+"Sertraline, paroxetine, or fluoxetine",active comparator,1,1,0.0,0.0013632313738850207
+Response inhibition training,treatment,1,1,0.0,0.030991060814190466
+Quetiapine,treatment,1,1,0.0,0.0030302063798998908
+Reconsolidation of Traumatic Memories (RTM),treatment,1,1,0.0,0.030991060814190466
+Propranolol + Exposure (experimental paradigm),treatment,1,1,0.0,
+Saikokeishikankyoto,treatment,1,1,0.0,0.00020924099470663056
+Risperidone augmentation + Sertraline,treatment,1,1,0.0,
+Risperidone augmentation + Treatment as usual (TAU),treatment,1,1,0.0,
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Placebo evocation task,active comparator,1,1,0.0,0.0017100387853942916
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Memory specificity training,treatment,1,1,0.0,0.023215914696955307
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Sertraline,active comparator,1,1,0.0,
+Transcranial magnetic stimulation (TMS) + Treatment as usual (TAU),treatment,1,1,0.0,
+TNX-102 SL,treatment,1,1,0.0,0.0030302063798998908
+Tiagabine,treatment,1,1,0.0,0.0030302063798998908
+Topiramate augmentation,treatment,1,1,0.0,
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Treatment as usual (TAU),treatment,1,1,0.0,0.01284602432825842
+Trauma‐Informed Guilt Reduction (TrIGR),treatment,1,1,0.0,0.007291412061856464
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Venlafaxine,treatment,1,1,0.0,
+Trauma-focused cognitive behavioral therapy (TF-CBT) + Yoga,treatment,1,1,0.0,0.023215914696955307
+Trauma-focused psychotherapy,treatment,1,1,0.0,0.0007088237466651048
+Virtual reality exposure therapy (VRET) + Transcranial direct current stimulation (tDCS),treatment,1,1,0.0,0.00018663698505500857
+Virtual reality exposure therapy (VRET) + Alprazolam,active comparator,1,1,0.0,
+Written narrative exposure,active comparator,1,1,0.0,0.007415418188553594
+Ziprasidone augmentation + Treatment as usual (TAU),treatment,1,1,0.0,

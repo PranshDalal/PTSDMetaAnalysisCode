@@ -1,0 +1,15 @@
+variable,cluster
+age_mean,1
+female_pct,1
+military_pct,1
+duration_weeks,10
+pub_year,6
+log_n,4
+rob_ord,5
+individual_format,2
+mod_CIH,3
+mod_combined,8
+mod_other,7
+mod_pharmacotherapy,7
+mod_psychotherapy,7
+inactive_comparator,9

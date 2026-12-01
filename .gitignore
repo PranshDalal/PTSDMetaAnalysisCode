@@ -1,0 +1,4 @@
+__pycache__/
+manuscript/*.docx
+manuscript/*.pdf
+manuscript/supplement.txt

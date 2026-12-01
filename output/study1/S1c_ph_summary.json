@@ -1,0 +1,43 @@
+{
+  "structure_vs_null": [
+    {
+      "statistic": "H0_total",
+      "observed": 470.6127304583788,
+      "null_mean": 646.6922511271945,
+      "null_sd": 6.106050218008322,
+      "p_lower": 0.005,
+      "p_upper": 1.0
+    },
+    {
+      "statistic": "H1_total",
+      "observed": 43.10013389587402,
+      "null_mean": 76.73898981683817,
+      "null_sd": 4.221901173811074,
+      "p_lower": 0.005,
+      "p_upper": 1.0
+    },
+    {
+      "statistic": "H1_n",
+      "observed": 196.0,
+      "null_mean": 281.3969849246231,
+      "null_sd": 11.069942512364022,
+      "p_lower": 0.005,
+      "p_upper": 1.0
+    },
+    {
+      "statistic": "H1_max",
+      "observed": 0.9289398193359375,
+      "null_mean": 0.9622552442790275,
+      "null_sd": 0.10896234516401732,
+      "p_lower": 0.425,
+      "p_upper": 0.58
+    }
+  ],
+  "large_vs_small_effect": {
+    "W_H0": 7.482792139053345,
+    "W_H0_p": 0.925,
+    "W_H1": 8.050931718387556,
+    "W_H1_p": 0.215,
+    "n_each": 91
+  }
+}

@@ -1,0 +1,111 @@
+{
+ "_note": "All between-arm comparisons in the release; each cell = [n with g and SE, n missing g or SE]. Comparator: I inactive, A active, H head-to-head, C control-vs-control, X omnibus/unmatched. Modality of the treatment arm: P psychotherapy, F pharmacotherapy, H CIH, B nonpharmacologic biological, N nonpharmacologic cognitive, K collaborative care, O other, M combined.",
+ "comparator": {
+  "A": [
+   637,
+   324
+  ],
+  "C": [
+   111,
+   47
+  ],
+  "H": [
+   346,
+   184
+  ],
+  "I": [
+   544,
+   261
+  ],
+  "X": [
+   10,
+   225
+  ]
+ },
+ "decade": {
+  "1980": [
+   12,
+   3
+  ],
+  "1990": [
+   77,
+   76
+  ],
+  "2000": [
+   237,
+   230
+  ],
+  "2010": [
+   553,
+   484
+  ],
+  "2020": [
+   769,
+   248
+  ]
+ },
+ "modality": {
+  "B": [
+   66,
+   45
+  ],
+  "F": [
+   177,
+   115
+  ],
+  "H": [
+   101,
+   46
+  ],
+  "K": [
+   7,
+   1
+  ],
+  "M": [
+   157,
+   109
+  ],
+  "N": [
+   42,
+   12
+  ],
+  "O": [
+   105,
+   25
+  ],
+  "P": [
+   872,
+   416
+  ],
+  "control arm 1 / unmatched": [
+   121,
+   272
+  ]
+ },
+ "rob": {
+  "High": [
+   757,
+   443
+  ],
+  "Low": [
+   391,
+   240
+  ],
+  "Some Concerns": [
+   500,
+   358
+  ]
+ },
+ "flow": {
+  "total": 2689,
+  "missing_g": 1041,
+  "poolable": 1648,
+  "omnibus_or_unmatched": 10,
+  "ctl_vs_ctl": 111,
+  "completer": 477,
+  "other_population": 37,
+  "non_post_treatment": 447,
+  "duplicates": 2,
+  "primary_ITT_post": 564
+ }
+}

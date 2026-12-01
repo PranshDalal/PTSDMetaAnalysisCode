@@ -1,0 +1,67 @@
+Call:
+RoBMA(d = x$yb, se = x$se, model_type = "PSMA", chains = 4, sample = S, 
+    burnin = B, parallel = FALSE, seed = 20260724, silent = TRUE)
+
+Robust Bayesian meta-analysis
+Components summary:
+              Models Prior prob. Post. prob.  Inclusion BF
+Effect         18/36       0.500       0.676  2.090000e+00
+Heterogeneity  18/36       0.500       1.000 1.149693e+140
+Bias           32/36       0.500       0.937  1.491700e+01
+
+Model-averaged estimates:
+                   Mean Median 0.025 0.975
+mu                0.163  0.168 0.000 0.460
+tau               0.492  0.491 0.439 0.549
+omega[0,0.025]    1.000  1.000 1.000 1.000
+omega[0.025,0.05] 1.000  1.000 1.000 1.000
+omega[0.05,0.5]   1.000  1.000 1.000 1.000
+omega[0.5,0.95]   1.000  1.000 1.000 1.000
+omega[0.95,0.975] 1.000  1.000 1.000 1.000
+omega[0.975,1]    1.000  1.000 1.000 1.000
+PET               0.981  0.996 0.000 1.667
+PEESE             0.034  0.000 0.000 0.705
+The estimates are summarized on the Cohen's d scale (priors were specified on the Cohen's d scale).
+(Estimated publication weights omega correspond to one-sided p-values.)
+Call:
+RoBMA(d = x$yb, se = x$se, model_type = "PSMA", chains = 4, sample = S, 
+    burnin = B, parallel = FALSE, seed = 20260724, silent = TRUE)
+
+Robust Bayesian meta-analysis
+Components summary:
+              Models Prior prob. Post. prob.  Inclusion BF
+Effect         18/36       0.500       0.676  2.090000e+00
+Heterogeneity  18/36       0.500       1.000 1.149693e+140
+Bias           32/36       0.500       0.937  1.491700e+01
+
+Model-averaged estimates:
+                   Mean Median 0.025 0.975
+mu                0.163  0.168 0.000 0.460
+tau               0.492  0.491 0.439 0.549
+omega[0,0.025]    1.000  1.000 1.000 1.000
+omega[0.025,0.05] 1.000  1.000 1.000 1.000
+omega[0.05,0.5]   1.000  1.000 1.000 1.000
+omega[0.5,0.95]   1.000  1.000 1.000 1.000
+omega[0.95,0.975] 1.000  1.000 1.000 1.000
+omega[0.975,1]    1.000  1.000 1.000 1.000
+PET               0.981  0.996 0.000 1.667
+PEESE             0.034  0.000 0.000 0.705
+The estimates are summarized on the Cohen's d scale (priors were specified on the Cohen's d scale).
+(Estimated publication weights omega correspond to one-sided p-values.)
+
+Conditional estimates:
+                   Mean Median 0.025 0.975
+mu                0.241  0.231 0.046 0.466
+tau               0.492  0.491 0.439 0.549
+omega[0,0.025]    1.000  1.000 1.000 1.000
+omega[0.025,0.05] 0.991  1.000 0.920 1.000
+omega[0.05,0.5]   0.962  0.972 0.869 0.999
+omega[0.5,0.95]   0.819  0.871 0.478 0.998
+omega[0.95,0.975] 0.819  0.871 0.478 0.998
+omega[0.975,1]    0.825  0.872 0.478 1.000
+PET               1.089  1.069 0.363 1.676
+PEESE             0.935  0.935 0.179 1.679
+The estimates are summarized on the Cohen's d scale (priors were specified on the Cohen's d scale).
+(Estimated publication weights omega correspond to one-sided p-values.)
+
+k = 305  runtime: 8.282276 mins 
