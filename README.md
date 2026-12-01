@@ -4,7 +4,7 @@ This repository reproduces every number, table and figure in "The Comparator Eff
 
 ## Data
 
-The source is the PTSD Trials Standardized Data Repository maintained by the U.S. Department of Veterans Affairs National Center for PTSD (https://ptsd-va.data.socrata.com), release updated November 5–6, 2026. `data/raw/` holds the three tables as exported from the repository on December 1, 2026: PTSD Continuous Outcomes Between Arms (udp2-wgg5), Study Interventions (jckr-i5ky) and Sample Characteristics (yd5e-48pf). `01_build_dataset.py` applies the selection rules described in its docstring and in Section 2.1 of the manuscript, writes the analytic file `data/analytic_comparisons.csv` (564 effect sizes from 345 trials; columns in `schema.md`) and the missing-data cross-tabulations `data/missing_crosstabs.json`, which also holds the flow counts for Figure 1.
+The source is the PTSD Trials Standardized Data Repository maintained by the U.S. Department of Veterans Affairs National Center for PTSD (https://ptsd-va.data.socrata.com), release updated November 5–6, 2026. `data/raw/` holds the three tables: PTSD Continuous Outcomes Between Arms (udp2-wgg5), Study Interventions (jckr-i5ky) and Sample Characteristics (yd5e-48pf). `01_build_dataset.py` applies the selection rules described in its docstring and in Section 2.1 of the manuscript, writes the analytic file `data/analytic_comparisons.csv` (564 effect sizes from 345 trials; columns in `schema.md`) and the missing-data cross-tabulations `data/missing_crosstabs.json`, which also holds the flow counts for Figure 1.
 
 ## Requirements
 
