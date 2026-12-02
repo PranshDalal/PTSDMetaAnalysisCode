@@ -30,7 +30,7 @@ def primary(d):
 def units(d):
     """Study 1 analytic unit = one trial x comparator category (treatment-vs-control only).
     Effect sizes within a unit are combined by inverse-variance weighting, which removes
-    the multiple-scale / multiple-arm dependence that inflated n in the earlier analyses."""
+    the multiple-scale / multiple-arm dependence"""
     p = primary(d)
     p = p[p.comparator_type.isin(["inactive", "active"])].copy()
     p["w"] = 1 / p.var_g
