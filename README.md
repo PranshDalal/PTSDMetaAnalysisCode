@@ -1,6 +1,6 @@
-# Mapping heterogeneity in PTSD treatment trials: code and data
+# Comparator Type Is the Largest Identifiable Source of Heterogeneity in PTSD Treatment Trials: Topological, Network, Machine-Learning and Meta-Analytic Evidence from 345 Randomized Trials: code and data
 
-This repository reproduces every number, table and figure in "The Comparator Effect in PTSD Treatment Trials: Network, Topological and Machine-Learning Mapping Followed by Multilevel Meta-Analysis" (Dalal, Mazin, Patel, Nallamilli, Bhaskar and Jahanikia). Study 1 is exploratory and maps heterogeneity across trials with network analysis, Mapper and persistent homology, trial-grouped machine learning and a mediation SEM. Study 2 is a three-level meta-analysis of comparator type with publication-bias adjustment.
+This repository reproduces every number, table and figure in "Comparator Type Is the Largest Identifiable Source of Heterogeneity in PTSD Treatment Trials: Topological, Network, Machine-Learning and Meta-Analytic Evidence from 345 Randomized Trials" (Dalal, Mazin, Patel, Nallamilli, Bhaskar and Jahanikia). Study 1 is exploratory and maps heterogeneity across trials with network analysis, Mapper and persistent homology, trial-grouped machine learning and a mediation SEM. Study 2 is a three-level meta-analysis of comparator type with publication-bias adjustment.
 
 ## Data
 
